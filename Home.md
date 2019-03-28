@@ -1,4 +1,4 @@
-Welcome to the me.github.io wiki!
+Welcome to personal wiki!
 
 This wiki serves as a central place to collect some useful informations.
 
